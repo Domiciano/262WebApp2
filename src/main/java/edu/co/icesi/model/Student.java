@@ -5,31 +5,30 @@ import java.util.List;
 
 public class Student {
 
+    private int id;
     private String code;
     //Example: A00123456
-
     private String name;
-
     private String program;
-
-    private List<Course> courses;
+    private int courseId;
 
     public Student() {
-        this.courses = new ArrayList<>();
     }
 
-    public Student(String code, String name, String program) {
+    public Student(int id, String code, String name, String program, int courseId) {
+        this.id = id;
         this.code = code;
         this.name = name;
         this.program = program;
-        this.courses = new ArrayList<>();
+        this.courseId = courseId;
     }
 
-    public Student(String code, String name, String program, List<Course> courses) {
-        this.code = code;
-        this.name = name;
-        this.program = program;
-        this.courses = courses != null ? courses : new ArrayList<>();
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
     }
 
     public String getCode() {
@@ -56,16 +55,11 @@ public class Student {
         this.program = program;
     }
 
-    public List<Course> getCourses() {
-        return courses;
+    public int getCourseId() {
+        return courseId;
     }
 
-    public void setCourses(List<Course> courses) {
-        this.courses = courses;
-    }
-
-    @Override
-    public String toString() {
-        return code + " - " + name + " (" + program + ")";
+    public void setCourseId(int courseId) {
+        this.courseId = courseId;
     }
 }

@@ -22,6 +22,7 @@
     <bean id="studentService"
           class="edu.co.icesi.service.StudentService">
         <constructor-arg ref="studentRepository"/>
+        <constructor-arg ref="courseRepository"/>
     </bean>
 
 </beans>
