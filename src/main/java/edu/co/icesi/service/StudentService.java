@@ -3,9 +3,11 @@ package edu.co.icesi.service;
 import edu.co.icesi.model.Student;
 import edu.co.icesi.repository.CourseRepository;
 import edu.co.icesi.repository.StudentRepository;
+import org.springframework.stereotype.Service;
 
 import java.util.List;
 
+@Service
 public class StudentService {
 
     private StudentRepository studentRepository;

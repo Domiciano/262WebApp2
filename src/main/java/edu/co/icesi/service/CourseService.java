@@ -2,10 +2,12 @@ package edu.co.icesi.service;
 
 import edu.co.icesi.model.Course;
 import edu.co.icesi.repository.CourseRepository;
+import org.springframework.stereotype.Service;
 
 import java.util.Collection;
 import java.util.List;
 
+@Service
 public class CourseService {
 
     private CourseRepository courseRepository;

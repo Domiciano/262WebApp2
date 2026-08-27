@@ -1,12 +1,16 @@
 package edu.co.icesi.repository;
 
 import edu.co.icesi.model.Course;
+import jakarta.annotation.PostConstruct;
+import org.springframework.stereotype.Component;
+import org.springframework.stereotype.Repository;
 
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.HashMap;
 import java.util.List;
 
+@Repository
 public class CourseRepository {
     private HashMap<Integer, Course> courses;
 
@@ -26,6 +30,7 @@ public class CourseRepository {
         return courses.containsKey(courseID);
     }
 
+    @PostConstruct
     private void initialize() {
         Course a = new Course();
         a.setId(1);
