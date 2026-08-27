@@ -25,4 +25,20 @@ public class CourseRepository {
     public boolean existById(int courseID) {
         return courses.containsKey(courseID);
     }
+
+    private void initialize() {
+        Course a = new Course();
+        a.setId(1);
+        a.setName("Computación en internet II");
+        a.setSchedule("MA JU 2PM a 4PM");
+        a.setProfessorName("Kevin Rodriguez");
+        courses.put(a.getId(), a);
+
+        Course b = new Course();
+        b.setId(2);
+        b.setName("Estructuras Discretas III");
+        b.setSchedule("MA JU 4PM a 6PM");
+        b.setProfessorName("Juan Marcos Caidedo");
+        courses.put(b.getId(), b);
+    }
 }
