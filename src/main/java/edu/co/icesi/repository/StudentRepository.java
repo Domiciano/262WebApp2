@@ -15,9 +15,6 @@ public class StudentRepository {
     @Autowired
     private CourseRepository courseRepository;
 
-
-
-
     public List<Student> findAll() {
         return students;
     }

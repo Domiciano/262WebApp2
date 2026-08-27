@@ -3,6 +3,7 @@ package edu.co.icesi.service;
 import edu.co.icesi.model.Student;
 import edu.co.icesi.repository.CourseRepository;
 import edu.co.icesi.repository.StudentRepository;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
@@ -10,13 +11,11 @@ import java.util.List;
 @Service
 public class StudentService {
 
+    @Autowired
     private StudentRepository studentRepository;
+    @Autowired
     private CourseRepository courseRepository;
 
-    public StudentService(StudentRepository studentRepository, CourseRepository courseRepository) {
-        this.studentRepository = studentRepository;
-        this.courseRepository = courseRepository;
-    }
 
     public void addStudent(Student student) {
         //Solo puedo registrar al estudiante si el curso existe
