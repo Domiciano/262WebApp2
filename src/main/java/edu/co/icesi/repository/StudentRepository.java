@@ -13,7 +13,7 @@ public class StudentRepository {
     private List<Student> students = new ArrayList<>();
 
     @Autowired
-    private CourseRepository courseRepository;
+    private ICourseRepository courseRepository;
 
     public List<Student> findAll() {
         return students;
